@@ -1,1 +1,1 @@
-contacta con [humo](contac)
+contacta con humo
